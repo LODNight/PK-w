@@ -1,4 +1,4 @@
-/// @description Controller hotkeys (F1 resolution, F2 debug, F11 fullscreen, T audio test, R reset)
+/// @description Controller hotkeys (F1 res, F2 debug, F11 full, J test dmg, Backspace reset)
 
 // F1: Toggle 640x360 <-> 480x270
 if (keyboard_check_pressed(vk_f1) && instance_exists(o_camera)) {
@@ -20,16 +20,13 @@ if (keyboard_check_pressed(vk_f11)) {
     window_set_fullscreen(!window_get_fullscreen());
 }
 
-// T: M1-04 smoke test for scr_audio + scr_weapons (cycles surface impact SFX at mouse position)
-if (keyboard_check_pressed(ord("T"))) {
-    var _surf = test_surfaces[test_surface_idx];
-    test_surface_idx = (test_surface_idx + 1) mod array_length(test_surfaces);
-    audio_play_surface_impact(_surf, mouse_x, mouse_y);
-    last_audio_test = "impact:" + _surf;
+// J: Temporary M1-06 damage & hit-flash test on o_player
+if (keyboard_check_pressed(ord("J")) && instance_exists(o_player)) {
+    o_player.take_damage(20, 180);
 }
 
-// R: Room restart
-if (keyboard_check_pressed(ord("R"))) {
+// Backspace (or Enter when dead): Room restart (R is reserved for Reload)
+if (keyboard_check_pressed(vk_backspace) || (instance_exists(o_player) && o_player.is_dead && keyboard_check_pressed(vk_enter))) {
     room_restart();
     exit;
 }

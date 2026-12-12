@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":1.920979,
+  "duration":0.860083,
   "exportDir":"",
   "name":"snd_impact_dirt_1",
   "parent":{

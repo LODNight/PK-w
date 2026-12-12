@@ -10,6 +10,15 @@ look_ahead_factor = 0.12;
 look_ahead_max = 28;
 target = noone;
 
+// Screen shake (M1-06)
+shake_mag = 0;
+shake_decay = 18;
+
+/// @function add_shake(_amount)
+add_shake = function(_amount) {
+    shake_mag = max(shake_mag, _amount);
+};
+
 cam_x = 0;
 cam_y = 0;
 cam = camera_create_view(0, 0, cam_w, cam_h, 0, -1, -1, -1, 0, 0);

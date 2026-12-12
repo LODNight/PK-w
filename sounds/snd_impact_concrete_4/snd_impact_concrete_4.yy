@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":3.0000000,
+  "duration":1.073208,
   "exportDir":"",
   "name":"snd_impact_concrete_4",
   "parent":{

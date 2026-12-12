@@ -1,6 +1,16 @@
-/// @description M1-03 Normalized 8-dir movement, wall sliding, mouse aim, and footsteps
+/// @description M1-03/05/06 Movement, aiming, shooting, reloading, and feedback timers
 
 var _dt = min(delta_time / 1000000, 0.05);
+
+// Decay visual feedback timers even if dead
+if (hit_flash_timer > 0) hit_flash_timer = max(0, hit_flash_timer - _dt);
+if (muzzle_flash_timer > 0) muzzle_flash_timer = max(0, muzzle_flash_timer - _dt);
+if (recoil_offset > 0) recoil_offset = max(0, recoil_offset - 18 * _dt);
+if (fire_cooldown > 0) fire_cooldown = max(0, fire_cooldown - _dt);
+
+if (is_dead) {
+    exit;
+}
 
 // --- 1. Movement input & X/Y wall collision ---
 var _ix = (keyboard_check(ord("D")) || keyboard_check(vk_right)) - (keyboard_check(ord("A")) || keyboard_check(vk_left));
@@ -54,5 +64,67 @@ aim_dir = point_direction(x, y + weapon_offset_y, mouse_x, mouse_y);
 facing = (aim_dir > 90 && aim_dir < 270) ? -1 : 1;
 image_xscale = facing;
 
-// --- 3. Spatial audio listener ---
+// --- 3. Reloading (R key) ---
+if (keyboard_check_pressed(ord("R"))) {
+    start_reload();
+}
+
+if (is_reloading) {
+    reload_timer -= _dt;
+    if (reload_timer <= 0) {
+        var _needed = weapon.mag_size - ammo_mag;
+        var _load = min(_needed, ammo_reserve);
+        ammo_mag += _load;
+        ammo_reserve -= _load;
+        is_reloading = false;
+        reload_timer = 0;
+    }
+}
+
+// --- 4. Shooting (Left Mouse Button) ---
+var _fire_input = weapon.auto
+    ? mouse_check_button(mb_left)
+    : mouse_check_button_pressed(mb_left);
+
+if (_fire_input && !is_reloading && fire_cooldown <= 0) {
+    if (ammo_mag > 0) {
+        ammo_mag -= 1;
+        fire_cooldown = weapon.fire_rate;
+
+        var _wx = x + facing * 2;
+        var _wy = y + weapon_offset_y;
+        muzzle_x = _wx + lengthdir_x(weapon.muzzle_dist, aim_dir);
+        muzzle_y = _wy + lengthdir_y(weapon.muzzle_dist, aim_dir);
+
+        // Guard against spawning bullet inside a wall right in front of the player
+        var _spawn_wall = collision_line(_wx, _wy, muzzle_x, muzzle_y, o_wall, false, true);
+        if (_spawn_wall != noone) {
+            audio_play_surface_impact(_spawn_wall.surface_type, muzzle_x, muzzle_y);
+        } else {
+            repeat (weapon.pellets) {
+                var _b = instance_create_layer(muzzle_x, muzzle_y, layer, o_bullet);
+                _b.owner_id = id;
+                _b.team = "player";
+                _b.damage = weapon.damage;
+                _b.move_speed = weapon.bullet_speed;
+                _b.dir = aim_dir + random_range(-weapon.spread, weapon.spread);
+                _b.sprite_index = weapon.bullet_sprite;
+                _b.image_angle = _b.dir;
+            }
+        }
+
+        // Audio & visual combat feedback
+        audio_play_variant(weapon.shot_sounds, 12, 0.95, 0.96, 1.04);
+        recoil_offset = weapon.recoil_kick;
+        muzzle_flash_timer = 0.04;
+        if (instance_exists(o_camera)) {
+            o_camera.add_shake(weapon.recoil_kick * 0.75);
+        }
+    } else if (ammo_reserve > 0) {
+        // Clicking on empty mag starts reload automatically
+        start_reload();
+    }
+}
+
+// --- 5. Spatial audio listener ---
 audio_listener_position(x, y, 0);

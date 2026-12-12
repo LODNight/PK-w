@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":2.085813,
+  "duration":0.692708,
   "exportDir":"",
   "name":"snd_impact_glass_4",
   "parent":{
