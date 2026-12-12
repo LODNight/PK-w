@@ -6,6 +6,8 @@ win_w = 1280;
 win_h = 720;
 
 follow_lerp = 0.15;
+look_ahead_factor = 0.12;
+look_ahead_max = 28;
 target = noone;
 
 cam_x = 0;

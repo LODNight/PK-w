@@ -32,13 +32,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"s_p_1_idle",
-    "path":"sprites/s_p_1_idle/s_p_1_idle.yy",
-  },
-  "spriteMaskId":{
-    "name":"s_p_1_idle",
-    "path":"sprites/s_p_1_idle/s_p_1_idle.yy",
-  },
+  "spriteId":null,
+  "spriteMaskId":null,
   "visible":true,
 }

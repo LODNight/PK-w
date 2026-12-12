@@ -72,8 +72,11 @@
   "resources":[
     {"id":{"name":"o_camera","path":"objects/o_camera/o_camera.yy",},},
     {"id":{"name":"o_game","path":"objects/o_game/o_game.yy",},},
+    {"id":{"name":"o_player","path":"objects/o_player/o_player.yy",},},
     {"id":{"name":"o_wall","path":"objects/o_wall/o_wall.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"scr_audio","path":"scripts/scr_audio/scr_audio.yy",},},
+    {"id":{"name":"scr_weapons","path":"scripts/scr_weapons/scr_weapons.yy",},},
     {"id":{"name":"snd_assault_burst_1","path":"sounds/snd_assault_burst_1/snd_assault_burst_1.yy",},},
     {"id":{"name":"snd_assault_burst_2","path":"sounds/snd_assault_burst_2/snd_assault_burst_2.yy",},},
     {"id":{"name":"snd_assault_burst_3","path":"sounds/snd_assault_burst_3/snd_assault_burst_3.yy",},},

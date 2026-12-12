@@ -1,8 +1,12 @@
 /// @description Smooth camera follow clamped to room boundaries (End Step)
 
 if (instance_exists(target)) {
-    var _tx = target.x - cam_w * 0.5;
-    var _ty = target.y - cam_h * 0.5;
+    // Subtle mouse look-ahead clamped to look_ahead_max
+    var _lx = clamp((mouse_x - target.x) * look_ahead_factor, -look_ahead_max, look_ahead_max);
+    var _ly = clamp((mouse_y - target.y) * look_ahead_factor, -look_ahead_max, look_ahead_max);
+
+    var _tx = (target.x + _lx) - cam_w * 0.5;
+    var _ty = (target.y + _ly) - cam_h * 0.5;
 
     cam_x = lerp(cam_x, _tx, follow_lerp);
     cam_y = lerp(cam_y, _ty, follow_lerp);

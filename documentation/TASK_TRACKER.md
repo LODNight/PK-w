@@ -7,8 +7,8 @@
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
 | `M1-01` | Room Setup, Camera & Pixel Display | Critical | None | DONE | 1.5h | 2.0–2.5h |
 | `M1-02` | Wall Collision & Surface Types | Critical | `M1-01` | DONE | 1.0h | 1.5–2.0h |
-| `M1-03` | Player Movement, Aim & Footsteps | Critical | `M1-02` | TODO | 1.5h | 2.5–3.0h |
-| `M1-04` | Audio Helper & Weapon Data | High | None | TODO | 1.5h | 2.0–2.5h |
+| `M1-03` | Player Movement, Aim & Footsteps | Critical | `M1-02` | DONE | 1.5h | 2.5–3.0h |
+| `M1-04` | Audio Helper & Weapon Data | High | None | DONE | 1.5h | 2.0–2.5h |
 | `M1-05` | Shooting, Bullets & Reloading | Critical | `M1-03`, `M1-04` | TODO | 2.0h | 3.0–4.0h |
 | `M1-06` | Health, Damage & Combat Feedback | Critical | `M1-05` | TODO | 1.5h | 2.5–3.0h |
 | `M1-07` | Noise Emission & Enemy Perception | Critical | `M1-02`, `M1-05` | TODO | 2.0h | 3.0–4.0h |
