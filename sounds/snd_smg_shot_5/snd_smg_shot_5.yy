@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_smg_shot_5",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.302,
+  "exportDir":"",
+  "name":"snd_smg_shot_5",
+  "parent":{
+    "name":"Smg",
+    "path":"folders/Sounds/Guns/Smg.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":48000,
+  "soundFile":"snd_smg_shot_5.mp3",
+  "volume":1.0,
+}

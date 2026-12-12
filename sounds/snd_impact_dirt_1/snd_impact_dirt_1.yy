@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_impact_dirt_1",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.920979,
+  "exportDir":"",
+  "name":"snd_impact_dirt_1",
+  "parent":{
+    "name":"Dirt",
+    "path":"folders/Sounds/Guns/Impact/Dirt.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":48000,
+  "soundFile":"snd_impact_dirt_1.mp3",
+  "volume":0.85,
+}

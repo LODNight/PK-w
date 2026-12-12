@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_assault_shot_1",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.999208,
+  "exportDir":"",
+  "name":"snd_assault_shot_1",
+  "parent":{
+    "name":"Assault",
+    "path":"folders/Sounds/Guns/Assault.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":48000,
+  "soundFile":"snd_assault_shot_1.mp3",
+  "volume":1.0,
+}

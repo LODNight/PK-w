@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_shotgun_shot_6",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":3.0000000,
+  "exportDir":"",
+  "name":"snd_shotgun_shot_6",
+  "parent":{
+    "name":"Shotgun",
+    "path":"folders/Sounds/Guns/Shotgun.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":48000,
+  "soundFile":"snd_shotgun_shot_6.mp3",
+  "volume":1.0,
+}

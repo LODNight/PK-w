@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_impact_glass_2",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":3.0000000,
+  "exportDir":"",
+  "name":"snd_impact_glass_2",
+  "parent":{
+    "name":"Glass",
+    "path":"folders/Sounds/Guns/Impact/Glass.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":48000,
+  "soundFile":"snd_impact_glass_2.mp3",
+  "volume":0.85,
+}
