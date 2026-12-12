@@ -21,8 +21,15 @@ if (_wall != noone) {
     exit;
 }
 
-// 2. Check player hit if this is an enemy bullet
-if (team == "enemy") {
+// 2. Check actor hit by team
+if (team == "player") {
+    var _e = collision_line(x, y, _nx, _ny, o_enemy, false, true);
+    if (_e != noone && _e != owner_id && _e.state != "DEAD") {
+        _e.take_damage(damage, dir);
+        instance_destroy();
+        exit;
+    }
+} else if (team == "enemy") {
     var _p = collision_line(x, y, _nx, _ny, o_player, false, true);
     if (_p != noone && _p != owner_id && !_p.is_dead) {
         _p.take_damage(damage, dir);

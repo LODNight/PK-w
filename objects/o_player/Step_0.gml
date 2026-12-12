@@ -48,10 +48,11 @@ if (_moving) {
 
     sprite_index = s_p_1_walk;
 
-    // Rhythmic footstep SFX while moving
+    // Rhythmic footstep SFX & quiet stealth noise while moving
     footstep_timer -= _dt;
     if (footstep_timer <= 0) {
         audio_play_footstep(0.55);
+        emit_noise(x, y, 55, "player");
         footstep_timer = footstep_interval;
     }
 } else {
@@ -113,8 +114,9 @@ if (_fire_input && !is_reloading && fire_cooldown <= 0) {
             }
         }
 
-        // Audio & visual combat feedback
+        // Audio, noise propagation (M1-07), and visual combat feedback
         audio_play_variant(weapon.shot_sounds, 12, 0.95, 0.96, 1.04);
+        emit_noise(x, y, weapon.noise_radius, "player");
         recoil_offset = weapon.recoil_kick;
         muzzle_flash_timer = 0.04;
         if (instance_exists(o_camera)) {

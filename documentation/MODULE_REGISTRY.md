@@ -9,10 +9,10 @@ Only justified modules tied to concrete milestones are registered here.
 | `MOD-03` | Player Locomotion & Aim | 8-dir normalized movement, X/Y wall collision, mouse rotation, crosshair, walk animation & footsteps. | `MOD-02` | M1 | DONE |
 | `MOD-04` | Weapons, Shooting & Reload | Data-driven weapon structs (`scr_weapons`), firing cooldown, bullet spawning (`o_bullet`), reload timer, ammo counter. | `MOD-03`, `MOD-08` | M1 | DONE |
 | `MOD-05` | Health, Damage & Death | Shared damage interface, player/enemy HP, hit flash, death state, restart trigger on player death. | `MOD-03`, `MOD-04` | M1 | DONE |
-| `MOD-06` | Perception & Noise System | Vision cone + wall LOS (`scr_perception`), gunshot/footstep noise emission (`scr_noise`), enemy hearing. | `MOD-02`, `MOD-04` | M1 | PLANNED |
-| `MOD-07` | Enemy AI (FSM) | Single M1 enemy state machine (`IDLE/PATROL -> INVESTIGATE -> CHASE -> ATTACK -> DEAD`). | `MOD-02`, `MOD-05`, `MOD-06` | M1 | PLANNED |
+| `MOD-06` | Perception & Noise System | Vision cone + wall LOS (`scr_perception`), gunshot/footstep noise emission (`scr_noise`), enemy hearing. | `MOD-02`, `MOD-04` | M1 | DONE |
+| `MOD-07` | Enemy AI (FSM) | Single M1 enemy state machine (`IDLE/PATROL -> INVESTIGATE -> CHASE -> ATTACK -> DEAD`). | `MOD-02`, `MOD-05`, `MOD-06` | M1 | DONE |
 | `MOD-08` | Audio Feedback | Random variant playback, pitch jitter, material impact SFX, reload/mag SFX, rapid-fire throttling (`scr_audio`). | Existing `sounds/` | M1 | DONE |
-| `MOD-09` | Minimal Combat HUD | Draw GUI for HP, magazine/reserve ammo, reload indicator, and death/restart prompt. | `MOD-04`, `MOD-05` | M1 | PLANNED |
+| `MOD-09` | Minimal Combat HUD | Draw GUI for HP, magazine/reserve ammo, reload indicator, and death/restart prompt. | `MOD-04`, `MOD-05` | M1 | DONE |
 | `MOD-10` | Medical & Bleeding | Bleeding debuff over time and bandage item usage (`s_bandage_sm`, `s_bandage_lg`). | `MOD-05`, `MOD-11` | M2 | FUTURE |
 | `MOD-11` | Basic Inventory & Loot | Item/ammo/weapon pickup, basic loot container, simple inventory slots. | `MOD-03`, `MOD-04` | M2 | FUTURE |
 | `MOD-12` | Mission & Extraction | Mission objective tracking, extraction zone, win/fail states, run result screen. | `MOD-05`, `MOD-11` | M2 | FUTURE |

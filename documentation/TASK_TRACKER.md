@@ -11,10 +11,10 @@
 | `M1-04` | Audio Helper & Weapon Data | High | None | DONE | 1.5h | 2.0–2.5h |
 | `M1-05` | Shooting, Bullets & Reloading | Critical | `M1-03`, `M1-04` | DONE | 2.0h | 3.0–4.0h |
 | `M1-06` | Health, Damage & Combat Feedback | Critical | `M1-05` | DONE | 1.5h | 2.5–3.0h |
-| `M1-07` | Noise Emission & Enemy Perception | Critical | `M1-02`, `M1-05` | TODO | 2.0h | 3.0–4.0h |
-| `M1-08` | Enemy AI State Machine (Human Soldier) | Critical | `M1-06`, `M1-07` | TODO | 2.5h | 4.0–5.5h |
-| `M1-09` | Player Death, Restart & Minimal HUD | Critical | `M1-06`, `M1-08` | TODO | 1.5h | 2.0–3.0h |
-| `M1-10` | M1 Integration & Regression QA | Critical | `M1-01`..`M1-09` | TODO | 1.5h | 2.0–2.5h |
+| `M1-07` | Noise Emission & Enemy Perception | Critical | `M1-02`, `M1-05` | DONE | 2.0h | 3.0–4.0h |
+| `M1-08` | Enemy AI State Machine (Human Soldier) | Critical | `M1-06`, `M1-07` | DONE | 2.5h | 4.0–5.5h |
+| `M1-09` | Player Death, Restart & Minimal HUD | Critical | `M1-06`, `M1-08` | DONE | 1.5h | 2.0–3.0h |
+| `M1-10` | M1 Integration & Regression QA | Critical | `M1-01`..`M1-09` | DONE | 1.5h | 2.0–2.5h |
 
 **Revised M1 Total Effort:**
 - **Optimistic:** `16.5 hours` (ideal coding, minimal rework)
