@@ -4,8 +4,8 @@ Only justified modules tied to concrete milestones are registered here.
 
 | Module ID | Module Name | Responsibility | Dependencies | Milestone | Status |
 | :--- | :--- | :--- | :--- | :---: | :--- |
-| `MOD-01` | Core Controller & Camera | Game loop hooks, `Room1` camera view, smooth follow, look-ahead, screen shake, restart flow. | None | M1 | PLANNED |
-| `MOD-02` | World Collision & Surfaces | Solid wall/cover blocking (`o_wall`) and `surface_type` tagging for bullet impact SFX. | None | M1 | PLANNED |
+| `MOD-01` | Core Controller & Camera | Game loop hooks, `Room1` camera view, smooth follow, look-ahead, screen shake, restart flow. | None | M1 | DONE |
+| `MOD-02` | World Collision & Surfaces | Solid wall/cover blocking (`o_wall`) and `surface_type` tagging for bullet impact SFX. | None | M1 | DONE |
 | `MOD-03` | Player Locomotion & Aim | 8-dir normalized movement, X/Y wall collision, mouse rotation, crosshair, walk animation & footsteps. | `MOD-02` | M1 | PLANNED |
 | `MOD-04` | Weapons, Shooting & Reload | Data-driven weapon structs (`scr_weapons`), firing cooldown, bullet spawning (`o_bullet`), reload timer, ammo counter. | `MOD-03`, `MOD-08` | M1 | PLANNED |
 | `MOD-05` | Health, Damage & Death | Shared damage interface, player/enemy HP, hit flash, death state, restart trigger on player death. | `MOD-03`, `MOD-04` | M1 | PLANNED |

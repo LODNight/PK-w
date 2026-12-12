@@ -5,8 +5,8 @@
 ## Summary Board (M1 — Revised Effort)
 | Task ID | Feature | Priority | Dependencies | Status | Optimistic | Realistic |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| `M1-01` | Room Setup, Camera & Pixel Display | Critical | None | TODO | 1.5h | 2.0–2.5h |
-| `M1-02` | Wall Collision & Surface Types | Critical | `M1-01` | TODO | 1.0h | 1.5–2.0h |
+| `M1-01` | Room Setup, Camera & Pixel Display | Critical | None | DONE | 1.5h | 2.0–2.5h |
+| `M1-02` | Wall Collision & Surface Types | Critical | `M1-01` | DONE | 1.0h | 1.5–2.0h |
 | `M1-03` | Player Movement, Aim & Footsteps | Critical | `M1-02` | TODO | 1.5h | 2.5–3.0h |
 | `M1-04` | Audio Helper & Weapon Data | High | None | TODO | 1.5h | 2.0–2.5h |
 | `M1-05` | Shooting, Bullets & Reloading | Critical | `M1-03`, `M1-04` | TODO | 2.0h | 3.0–4.0h |
